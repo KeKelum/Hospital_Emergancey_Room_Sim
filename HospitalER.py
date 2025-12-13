@@ -12,7 +12,7 @@ DEFAULT_NUM_DOCTORS = 2
 DEFAULT_SIM_TIME = 200
 
 # Priority levels: lower number = higher priority
-PRIORITY_TYPES = {"Critical": 1, "Serious": 2, "Minor": 3}
+PRIORITY_TYPES = {"Immediate": 1, "Emergency": 2, "Urgent": 3, "Semi Urgent": 3}
 
 
 # -----------------------------
@@ -20,7 +20,7 @@ PRIORITY_TYPES = {"Critical": 1, "Serious": 2, "Minor": 3}
 # arrival -> waiting -> treatment -> departure 
 # -----------------------------
 def patient(env, name, doctors, service_time, wait_times, busy_time_ref):
-    priority_type = random.choices(list(PRIORITY_TYPES.keys()), weights=[1, 2, 4])[0]
+    priority_type = random.choices(list(PRIORITY_TYPES.keys()), weights=[1, 2, 4, 8])[0]
     priority = PRIORITY_TYPES[priority_type]
     arrival_time = env.now
 
