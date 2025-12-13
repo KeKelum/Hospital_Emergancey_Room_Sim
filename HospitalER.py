@@ -154,7 +154,8 @@ def scenario_analysis(priority_type, arrival_rate_plot=DEFAULT_ARRIVAL_RATE):
 interactive_simulation()
 
 # scenario comparison
-# scenario_analysis("Critical")
-# scenario_analysis("Serious")
-# scenario_analysis("Minor")
+# scenario_analysis("Immediate")
+# scenario_analysis("Emergency")
+# scenario_analysis("Urgent")
+# scenario_analysis("Semi Urgent")
 # scenario_analysis("Critical",10)
