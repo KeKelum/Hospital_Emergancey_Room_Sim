@@ -27,7 +27,6 @@ def patient(env, name, doctors, nurses, doctor_service_time, nurse_service_time,
     arrival_time = env.now
 
     # Nurse first (triage / minor treatment)
-    if priority_type != "Immediate"
     with nurses.request() as nurse_req:
         yield nurse_req
         nurse_start = env.now
