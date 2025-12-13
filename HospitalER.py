@@ -117,7 +117,7 @@ def visualize_results(avg_waits):
     """Generate visualizations for waiting times and utilization."""
     # Bar chart - average waiting times
     plt.figure(figsize=(8, 5))
-    plt.bar(avg_waits.keys(), avg_waits.values(), color=['red', 'orange', 'green'])
+    plt.bar(avg_waits.keys(), avg_waits.values(), color=['red', 'orange', 'yellow', 'green'])
     plt.title("Average Waiting Time per Patient Category")
     plt.xlabel("Patient Type")
     plt.ylabel("Average Wait (minutes)")
