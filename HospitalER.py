@@ -163,11 +163,11 @@ def visualize_results(avg_waits):
 # -----------------------------
 def scenario_analysis(priority_type, arrival_rate_plot=DEFAULT_ARRIVAL_RATE):
     """Run multiple simulations for different numbers of doctors and compare results."""
-    scenarios = [2, 3, 4]
+    scenarios = [2, 4, 6, 8, 10]
     avg_waits_all = []
 
     for d in scenarios:
-        avg_waits, _, _ = run_simulation(num_doctors=d,
+        avg_waits, _, _, _ = run_simulation(num_doctors=d,
                                          num_nurses=DEFAULT_NUM_NURSES,
                                          arrival_rate=arrival_rate_plot,
                                          sim_time=DEFAULT_SIM_TIME)
