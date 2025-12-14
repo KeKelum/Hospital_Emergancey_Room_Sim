@@ -6,11 +6,11 @@ import matplotlib.pyplot as plt
 # GLOBAL DEFAULT PARAMETERS
 RANDOM_SEED = 42
 DEFAULT_ARRIVAL_RATE = 7             # average time between patient arrivals
-DEFAULT_DOCTOR_SERVICE_TIME = 10     # average treatment time
+DEFAULT_DOCTOR_SERVICE_TIME = 25     # average treatment time
 DEFAULT_NURSE_SERVICE_TIME = 5       # average treatment time or triage evaluation 
-DEFAULT_NUM_DOCTORS = 2
-DEFAULT_NUM_NURSES = 3
-DEFAULT_SIM_TIME = 200
+DEFAULT_NUM_DOCTORS = 4
+DEFAULT_NUM_NURSES = 6
+DEFAULT_SIM_TIME = 1440
 
 # Priority levels
 PRIORITY_TYPES = {
