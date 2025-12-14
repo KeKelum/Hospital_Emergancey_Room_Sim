@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 
 # GLOBAL DEFAULT PARAMETERS
 RANDOM_SEED = 42
-DEFAULT_ARRIVAL_RATE = 5             # average time between patient arrivals
+DEFAULT_ARRIVAL_RATE = 7             # average time between patient arrivals
 DEFAULT_DOCTOR_SERVICE_TIME = 10     # average treatment time
 DEFAULT_NURSE_SERVICE_TIME = 5       # average treatment time or triage evaluation 
 DEFAULT_NUM_DOCTORS = 2
