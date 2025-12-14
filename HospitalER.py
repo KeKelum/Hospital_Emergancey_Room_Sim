@@ -104,8 +104,9 @@ def run_simulation(num_doctors, num_nurses, arrival_rate, sim_time):
 
     doctor_util = doctor_busy_ref[0] / (num_doctors * sim_time) * 100
     nurse_util = nurse_busy_ref[0] / (num_nurses * sim_time) * 100
+    total_patients = sum(len(times) for times in wait_times.values())
 
-    return avg_waits, doctor_util, nurse_util
+    return avg_waits, doctor_util, nurse_util, total_patients
 
 
 # -----------------------------
@@ -130,7 +131,7 @@ def interactive_simulation():
         sim_time = DEFAULT_SIM_TIME
 
     # Run simulation
-    avg_waits, doc_util, nurse_util = run_simulation(num_doctors, num_nurses, arrival_rate, sim_time)
+    avg_waits, doc_util, nurse_util, total_patients = run_simulation(num_doctors, num_nurses, arrival_rate, sim_time)
 
     # Display results
     print("\n=== Results ===")
@@ -138,6 +139,7 @@ def interactive_simulation():
         print(f"{k} avg wait: {v:.2f} min")
     print(f"Doctor utilization: {doc_util:.2f}%")
     print(f"Nurse utilization: {nurse_util:.2f}%")
+    print(f"Total patients treated: {total_patients}")
 
     visualize_results(avg_waits)
 
